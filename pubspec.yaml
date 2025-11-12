@@ -1,0 +1,57 @@
+name: delxat
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+environment:
+  sdk: ^3.9.2
+dependencies:
+  flutter:
+    sdk: flutter
+  # State Management
+  shared_preferences: ^2.2.2  # 添加这个依赖
+  math_expressions: ^2.4.0  # 用于公式计算
+  equatable: ^2.0.5        # 用于状态管理
+  flutter_bloc: ^9.1.1
+  hydrated_bloc: ^10.1.1
+  printing: ^5.9.1
+  pdf: ^3.10.4
+  excel: ^2.0.0  # 如果需要Excel导出
+
+  # Database
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Charts
+  fl_chart: ^1.1.1
+  # File Operations
+  flutter_plugin_android_lifecycle: ^2.0.1
+  file_picker: ^9.0.0
+  permission_handler: ^12.0.1
+  open_file: ^3.3.3
+  csv: ^6.0.0
+  path_provider: ^2.1.1
+  # Dependency Injection
+  get_it: ^9.0.5
+  # Date & Time
+  intl: ^0.20.2
+  # Form Validation (使用兼容版本)
+  formz: ^0.8.0
+  # Security
+  flutter_secure_storage: ^10.0.0-beta.4
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+  mockito: ^5.4.2
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+
